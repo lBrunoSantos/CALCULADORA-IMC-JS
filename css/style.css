@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(rgb(225, 225, 1), rgb(182, 182, 1), rgb(120, 120, 1));
+}
+
+#main {
+    background: rgb(222, 205, 17);
+    width: 450px;
+    flex-direction: column;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.6);
+    margin: 0;
+}
+
+#titulo {
+    border-bottom: 4px solid black;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 23px;
+}
+
+#questionario {
+    display: grid;
+    margin-top: 40px;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 20px 15px;
+
+    width: 80%;
+}
+
+#questionario label {
+
+    font-size: 25px;
+    border: none;
+    font-weight: bold;
+}
+
+#questionario input {
+    border: none;
+    border-radius: 2px;
+    height: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#questionario button {
+    background-color: black;
+    color: rgb(222, 205, 17);
+    border: 1px solid yellow;
+    border-radius: 6px;
+    grid-column: 1/ -1;
+    height: 45px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#questionario button:hover {
+    background-color: rgb(60, 56, 56);
+}
+
+#resultado1 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: black;
+    min-height: 130px;
+    grid-column: 1/ -1;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    overflow-wrap: break-word;
+
+}
+
+#resultado1 p {
+    color: rgb(222, 205, 17);
+    font-size: 22px;
+
+}
